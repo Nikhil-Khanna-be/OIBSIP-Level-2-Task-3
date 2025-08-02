@@ -1,0 +1,99 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    background-image: url(to\ do\ photo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.box{
+    position: fixed;
+    margin-top: 200px;
+    border: 2px solid black;
+    height: 150px;
+    width:600px;
+    text-align: center;
+    background-color: #E3C4A5;
+}
+.user-input{
+    height: 40px;
+    width: 200px;
+}
+.input-date{
+    height: 40px;
+}
+.add-btn{
+    margin-top: 10px;
+    height: 40px;
+    width: 80px;
+    background-color: #A66E4D;
+    cursor: pointer;
+}
+.add-btn:hover{
+    background-color: #916145;
+}
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f0f0f0;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+.task span {
+  flex: 1;
+}
+
+button {
+  margin-left: 5px;
+}
+.task-sections {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 70px;
+    padding: 20px;
+    width: 90vw;
+    position: absolute;
+    /* top: 250px; */
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 20px;
+}
+
+.section {
+    flex: 1;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Optional: Style for buttons inside task */
+.task button {
+    background-color: #A66E4D;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task button:hover {
+    background-color: #814c33;
+}
